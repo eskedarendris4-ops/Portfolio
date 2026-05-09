@@ -1,0 +1,100 @@
+﻿.topnav ul { 
+   list-style-type: none;
+   padding: 0;
+   margin: 0;
+   width: 140px;
+   background-color: gray;
+   position: fixed;
+   height: 100%;
+filter: brightness(60%);
+ 
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
+
+.hero {
+   padding-left: 50px;
+   margin-bottom: 50px;
+   text-align: center;
+}
+.aboutme {
+   margin-left: 200px;
+   font-weight: normal;
+}
+th, td {
+  font-weight: normal;
+}
+h2 {
+   text-align: center;
+}
+.core {
+   margin-left: 200px;
+   
+}
+.core ul {
+  list-style-type: none;
+  display: inline-block;
+}
+.core div p {
+  float: left;
+  
+}
+
+#main {
+  margin-left: 40px;
+}
+.work {
+  margin-left: 200px;
+}
+.skill {
+  margin-left: 200px;
+}
+.skill ul {
+  list-style-type: none;
+}
+.projects {
+  margin-left: 200px;
+  display: flex;
+  padding-right: 200px;
+}
+.contact {
+  margin-left: 200px;
+}
+.contact ul {
+  list-style-type: none;
+}
+.projects img {
+  width: 400px;
+  height: 400px;
+  float: left;
+
+}
+body {
+  background-color: black;
+  color: white;
+}
+table, th, td{
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+.column {
+  flex: 20%;
+  
+}
+
+input[type=text], select {
+  width: 100%;
+  display: in-line block;
+  padding: 12px;
+  margin: 8px 20px;
+}
